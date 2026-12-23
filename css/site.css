@@ -58,3 +58,16 @@ nav.sommaire .sommaire-titre { margin: 0 0 4px; font-weight: 700; color: var(--t
 nav.sommaire ul { margin: 0; padding-left: 20px; }
 nav.sommaire li { margin: 0; }
 nav.sommaire a { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* Grand affichage */
+.grand-btn { display: inline-flex; align-items: center; gap: 6px; flex: none; min-height: 44px; margin-left: 8px; padding: 0 16px; border: 1px solid var(--acc-txt); border-radius: 99px; background: var(--bg); color: var(--acc-txt); font: inherit; font-weight: 700; cursor: pointer; }
+.grand-btn[aria-pressed="true"] { background: var(--acc); border-color: var(--acc); color: #fff; }
+@media (max-width: 900px) { .grand-btn { margin: 8px 0 0; } }
+html.grand { --w: 900px; --mut: var(--ink); font-size: 23px; }
+html.grand body { line-height: 1.65; }
+html.grand .fil, html.grand .note, html.grand footer.site { font-size: 1rem; }
+@media (max-width: 1200px) { html.grand header.site .wrap { flex-wrap: wrap; } html.grand nav.menu ul { justify-content: flex-start; } }
+@media (max-width: 900px) { html.grand { font-size: 21px; } }
+@media print { .grand-btn { display: none; } html.grand { font-size: 17px; } }
+nav.menu li { margin: 0; }
+html.grand th, html.grand td { hyphens: auto; overflow-wrap: anywhere; }
