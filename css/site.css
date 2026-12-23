@@ -135,3 +135,43 @@ button.bouton { border: 0; font: inherit; font-weight: 700; cursor: pointer; }
 .questions .carte > :last-child { margin-bottom: 0; }
 nav.menu a[aria-current="true"] { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 6px; font-weight: 700; }
 .grille .carte { margin: 0; }
+
+/* Résultats sportifs */
+details.res { border: 1px solid var(--line); border-radius: 8px; margin: 0 0 12px; background: var(--bg2); }
+details.res summary { display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 10px 16px; cursor: pointer; list-style: none; }
+details.res summary::-webkit-details-marker { display: none; }
+details.res summary::after { content: ""; flex: none; width: 10px; height: 10px; margin: 0 4px 4px auto; border: solid var(--acc-txt); border-width: 0 3px 3px 0; transform: rotate(45deg); }
+details.res[open] summary::after { transform: rotate(225deg); margin-bottom: -4px; }
+details.res > p { margin: 0; padding: 0 16px 12px; }
+.res-liste { list-style: none; margin: 0; padding: 0 16px; }
+.res-liste li { display: flex; align-items: center; gap: 12px; margin: 0; padding: 10px 0; border-top: 1px solid var(--line); }
+.res-liste li > div { flex: 1; min-width: 0; }
+.rang { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 1px solid var(--mut); border-radius: 50%; font-weight: 700; background: var(--bg); }
+.rang-1, .rang-2, .rang-3 { border: 0; color: #1a1a1a; }
+.rang-1 { background: #f2c230; }
+.rang-2 { background: #c9ced6; }
+.rang-3 { background: #dfa06a; }
+.dip-btn { flex: none; min-height: 44px; padding: 0 14px; border: 1px solid var(--acc-txt); border-radius: 8px; background: var(--bg); color: var(--acc-txt); font: inherit; font-weight: 700; cursor: pointer; }
+@media (max-width: 480px) { .res-liste li { flex-wrap: wrap; } .res-liste li > div { flex: 1 1 calc(100% - 52px); } .dip-btn { margin-left: 52px; } }
+.dip-fenetre { width: min(900px, 94vw); max-height: 94vh; padding: 16px; border: 0; border-radius: 8px; background: var(--bg); color: var(--ink); }
+.dip-fenetre::backdrop { background: rgba(0, 0, 0, .6); }
+.dip-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; margin-top: 12px; }
+.dip-actions .qcm-lien { margin: 0; }
+.diplome { box-sizing: border-box; padding: 20px; border: 6px solid #1377c5; outline: 3px solid #d21f08; outline-offset: -14px; background: #fff; color: #1a1a1a; text-align: center; font-size: 17px; }
+.diplome img { height: 120px; width: auto; }
+.diplome p { margin: 0 0 8px; }
+.diplome .dip-titre { font-size: 34px; font-weight: 700; color: #000; }
+.diplome .dip-nom { font-size: 30px; font-weight: 700; color: #0f5c9a; overflow-wrap: break-word; }
+.diplome .dip-place { font-size: 26px; font-weight: 700; color: #d21f08; }
+.diplome .dip-epreuve { font-weight: 700; }
+.diplome .dip-note { margin: 12px 0 4px; font-size: 14px; color: #595959; }
+@page diplome { size: A4 landscape; margin: 10mm; }
+@media print {
+  html.impression-diplome body > :not(.a-imprimer) { display: none !important; }
+  .a-imprimer { page: diplome; height: 188mm; padding: 14mm 12mm 8mm; font-size: 15pt; display: flex; flex-direction: column; align-items: center; justify-content: center; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .a-imprimer img { height: 46mm !important; }
+  .a-imprimer .dip-titre { font-size: 34pt; }
+  .a-imprimer .dip-nom { font-size: 30pt; }
+  .a-imprimer .dip-place { font-size: 26pt; }
+  .a-imprimer .dip-note { font-size: 10pt; }
+}
