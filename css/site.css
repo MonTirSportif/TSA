@@ -39,4 +39,4 @@ footer.site a { display: inline-flex; align-items: center; min-height: 44px; }
 .lien-saut:focus { left: 16px; top: 16px; background: var(--acc); color: #fff; padding: 8px; z-index: 9; }
 header.site img.logo-tsa { height: 96px; width: auto; }
 header.site .wrap { gap: 0; }
-.logo-mts { height: 14px; width: auto; vertical-align: middle; margin-right: 8px; }
+.logo-mts { height: 12px; width: auto; vertical-align: middle; margin-right: 8px; }
