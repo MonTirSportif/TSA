@@ -71,3 +71,6 @@ html.grand .fil, html.grand .note, html.grand footer.site { font-size: 1rem; }
 @media print { .grand-btn { display: none; } html.grand { font-size: 17px; } }
 nav.menu li { margin: 0; }
 html.grand th, html.grand td { hyphens: auto; overflow-wrap: anywhere; }
+.palette { list-style: none; padding: 0; }
+.palette li { position: relative; min-height: 48px; padding-left: 60px; }
+.nuance { position: absolute; left: 0; top: 2px; width: 44px; height: 44px; border: 1px solid var(--mut); border-radius: 8px; }
