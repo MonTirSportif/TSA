@@ -1,3 +1,5 @@
+@font-face { font-family: "Luciole"; font-style: normal; font-weight: 400; font-display: swap; src: url(../fonts/luciole-regular.woff2) format("woff2"); }
+@font-face { font-family: "Luciole"; font-style: normal; font-weight: 700; font-display: swap; src: url(../fonts/luciole-bold.woff2) format("woff2"); }
 :root { --acc: #1377c5; --acc-txt: #0f5c9a; --titre: #000000; --rouge: #d21f08; --ink: #1a1a1a; --mut: #595959; --bg: #ffffff; --bg2: #f4f5f6; --line: #d9dbde; --w: 720px; --wl: 1120px; }
 @media (prefers-color-scheme: dark) { :root { --acc-txt: #7dbcf0; --titre: #ffffff; --ink: #eeeeee; --mut: #b8b8b8; --bg: #141414; --bg2: #202020; --line: #3a3a3a; } }
 * { box-sizing: border-box; }
@@ -74,3 +76,5 @@ html.grand th, html.grand td { hyphens: auto; overflow-wrap: anywhere; }
 .palette { list-style: none; padding: 0; }
 .palette li { position: relative; min-height: 48px; padding-left: 60px; }
 .nuance { position: absolute; left: 0; top: 2px; width: 44px; height: 44px; border: 1px solid var(--mut); border-radius: 8px; }
+h1, h2, h3 { overflow-wrap: break-word; hyphens: manual; }
+@media (max-width: 380px) { html.grand h1 { font-size: 1.5rem; } }
