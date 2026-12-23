@@ -52,7 +52,7 @@ header.site .wrap { gap: 0; }
 header.site .wrap { flex-wrap: nowrap; align-items: center; }
 nav.menu { flex: 1 1 auto; min-width: 0; }
 nav.menu ul { margin: 0; justify-content: flex-end; }
-@media (max-width: 900px) { header.site .wrap { flex-wrap: wrap; } nav.menu ul { justify-content: flex-start; } }
+@media (max-width: 1100px) { header.site .wrap { flex-wrap: wrap; } nav.menu ul { justify-content: flex-start; } }
 nav.fil { margin: 16px 0 0; font-size: .9rem; color: var(--mut); }
 nav.fil a { min-height: 44px; display: inline-flex; align-items: center; }
 nav.sommaire { background: var(--bg2); border: 1px solid var(--line); border-radius: 8px; padding: 12px 16px; margin: 16px 0 24px; }
@@ -64,11 +64,11 @@ nav.sommaire a { display: inline-flex; align-items: center; min-height: 44px; }
 /* Grand affichage */
 .grand-btn { display: inline-flex; align-items: center; gap: 6px; flex: none; min-height: 44px; margin-left: 8px; padding: 0 16px; border: 1px solid var(--acc-txt); border-radius: 99px; background: var(--bg); color: var(--acc-txt); font: inherit; font-weight: 700; cursor: pointer; }
 .grand-btn[aria-pressed="true"] { background: var(--acc); border-color: var(--acc); color: #fff; }
-@media (max-width: 900px) { .grand-btn { margin: 8px 0 0; } }
+@media (max-width: 1100px) { .grand-btn { margin: 8px 0 0; } }
 html.grand { --w: 900px; --mut: var(--ink); font-size: 23px; }
 html.grand body { line-height: 1.65; }
 html.grand .fil, html.grand .note, html.grand footer.site { font-size: 1rem; }
-@media (max-width: 1200px) { html.grand header.site .wrap { flex-wrap: wrap; } html.grand nav.menu ul { justify-content: flex-start; } }
+@media (max-width: 1300px) { html.grand header.site .wrap { flex-wrap: wrap; } html.grand nav.menu ul { justify-content: flex-start; } }
 @media (max-width: 900px) { html.grand { font-size: 21px; } }
 @media print { .grand-btn { display: none; } html.grand { font-size: 17px; } }
 nav.menu li { margin: 0; }
@@ -78,3 +78,5 @@ html.grand th, html.grand td { hyphens: auto; overflow-wrap: anywhere; }
 .nuance { position: absolute; left: 0; top: 2px; width: 44px; height: 44px; border: 1px solid var(--mut); border-radius: 8px; }
 h1, h2, h3 { overflow-wrap: break-word; hyphens: manual; }
 @media (max-width: 380px) { html.grand h1 { font-size: 1.5rem; } }
+nav.menu a { padding: 0 9px; white-space: nowrap; }
+@media (max-width: 1300px) { html.grand .grand-btn { margin: 8px 0 0; } }
