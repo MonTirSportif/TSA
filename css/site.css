@@ -41,3 +41,8 @@ header.site img.logo-tsa { height: 96px; width: auto; }
 header.site .wrap { gap: 0; }
 .logo-mts { height: 12px; width: auto; vertical-align: middle; margin-right: 8px; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.galerie { grid-template-columns: 1fr; }
+@media (min-width: 760px) { .galerie { grid-template-columns: 1fr 1fr; } }
+.galerie figure { margin: 0; }
+.galerie img { width: 100%; height: auto; border-radius: 8px; display: block; }
+.galerie figcaption { margin-top: 6px; }
