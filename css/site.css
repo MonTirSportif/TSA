@@ -50,3 +50,5 @@ header.site .wrap { flex-wrap: nowrap; align-items: center; }
 nav.menu { flex: 1 1 auto; min-width: 0; }
 nav.menu ul { margin: 0; justify-content: flex-end; }
 @media (max-width: 900px) { header.site .wrap { flex-wrap: wrap; } nav.menu ul { justify-content: flex-start; } }
+nav.fil { margin: 16px 0 0; font-size: .9rem; color: var(--mut); }
+nav.fil a { min-height: 44px; display: inline-flex; align-items: center; }
