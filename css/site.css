@@ -129,3 +129,9 @@ button.bouton { border: 0; font: inherit; font-weight: 700; cursor: pointer; }
 .niveaux p { margin: 0; }
 .niveaux .niveau { color: var(--mut); font-size: .95rem; }
 .niveaux .epreuve { font-size: 1.15rem; font-weight: 700; color: var(--titre); }
+/* Accueil : les trois questions des visiteurs */
+.questions .carte { margin: 12px 0; }
+.questions h2 { margin: 0 0 6px; }
+.questions .carte > :last-child { margin-bottom: 0; }
+nav.menu a[aria-current="true"] { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 6px; font-weight: 700; }
+.grille .carte { margin: 0; }
