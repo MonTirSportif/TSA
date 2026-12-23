@@ -92,3 +92,15 @@ ol { padding-left: 24px; }
 .plan ul { margin: 0; padding-left: 20px; }
 .plan ul li { margin: 0; }
 .plan a { display: inline-flex; align-items: center; min-height: 44px; }
+/* Lecteur « Lire la page » */
+.lecteur { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 12px 0 16px; padding: 8px 0; background: var(--bg); }
+.lecteur.actif { position: sticky; top: 0; z-index: 5; border-bottom: 1px solid var(--line); }
+.lecteur .bouton { border: 0; font: inherit; font-weight: 700; gap: 8px; cursor: pointer; }
+.lecteur .bouton.stop { background: var(--bg); color: var(--acc-txt); border: 1px solid var(--acc-txt); }
+.lecteur [hidden] { display: none; }
+.lecteur label { display: inline-flex; align-items: center; gap: 6px; max-width: 100%; font-size: .95rem; white-space: nowrap; }
+.lecteur select { min-height: 44px; min-width: 0; max-width: 200px; padding: 0 8px; font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--mut); border-radius: 8px; }
+.lecteur p { flex: 1 1 100%; margin: 0; }
+@media (max-width: 600px) { .lecteur.actif label { display: none; } }
+.lu { outline: 3px solid var(--acc); outline-offset: 4px; border-radius: 4px; }
+@media print { .lecteur { display: none; } .lu { outline: 0; } }
