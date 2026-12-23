@@ -1,5 +1,5 @@
-:root { --acc: #1d4f91; --acc-txt: #163b6e; --ink: #1c1f24; --mut: #5a6270; --bg: #ffffff; --bg2: #f2f4f7; --line: #d5dae2; --w: 720px; --wl: 1120px; }
-@media (prefers-color-scheme: dark) { :root { --acc: #7fa6e0; --acc-txt: #a9c4ef; --ink: #eef0f3; --mut: #b4bbc7; --bg: #15181d; --bg2: #20252c; --line: #343b46; } }
+:root { --acc: #1377c5; --acc-txt: #0f5c9a; --titre: #000000; --rouge: #d21f08; --ink: #1a1a1a; --mut: #595959; --bg: #ffffff; --bg2: #f4f5f6; --line: #d9dbde; --w: 720px; --wl: 1120px; }
+@media (prefers-color-scheme: dark) { :root { --acc-txt: #7dbcf0; --titre: #ffffff; --ink: #eeeeee; --mut: #b8b8b8; --bg: #141414; --bg2: #202020; --line: #3a3a3a; } }
 * { box-sizing: border-box; }
 html { font-size: 17px; }
 body { margin: 0; font-family: "Luciole", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.5; }
@@ -9,7 +9,7 @@ a { color: var(--acc-txt); }
 .reseau { background: var(--bg2); font-size: .9rem; border-bottom: 1px solid var(--line); }
 .reseau .wrap { display: flex; flex-wrap: wrap; gap: 8px 16px; padding-top: 8px; padding-bottom: 8px; }
 .reseau a { min-height: 44px; display: inline-flex; align-items: center; }
-header.site { padding: 16px 0; border-bottom: 4px solid var(--acc); }
+header.site { padding: 16px 0; border-bottom: 4px solid var(--rouge); }
 header.site .wrap { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
 header.site img { height: 56px; width: auto; }
 header.site .nom { font-size: 1.4rem; font-weight: 700; color: var(--acc-txt); text-decoration: none; }
@@ -18,8 +18,9 @@ nav.menu a { display: inline-flex; align-items: center; min-height: 44px; paddin
 nav.menu a[aria-current="page"] { background: var(--acc); color: #fff; }
 .fil { font-size: .9rem; color: var(--mut); margin: 16px 0 0; }
 main { padding: 8px 0 32px; }
-h1 { font-size: 1.9rem; line-height: 1.2; margin: 24px 0 12px; color: var(--acc-txt); }
-h2 { font-size: 1.4rem; margin: 32px 0 8px; color: var(--acc-txt); }
+h1 { font-size: 1.9rem; line-height: 1.2; margin: 24px 0 12px; color: var(--titre); }
+h2 { font-size: 1.4rem; margin: 32px 0 8px; padding-left: 12px; border-left: 4px solid var(--rouge); color: var(--titre); }
+.carte h2 { padding-left: 0; border-left: 0; }
 h3 { font-size: 1.15rem; margin: 20px 0 6px; }
 p, li { margin: 0 0 12px; }
 ul.liste { padding-left: 20px; }
@@ -34,10 +35,10 @@ footer.site { background: var(--bg2); border-top: 1px solid var(--line); padding
 footer.site ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 16px; }
 footer.site a { display: inline-flex; align-items: center; min-height: 44px; }
 .note { color: var(--mut); font-size: .95rem; }
-:focus-visible { outline: 3px solid var(--acc); outline-offset: 2px; }
+:focus-visible { outline: 3px solid var(--acc-txt); outline-offset: 2px; }
 .lien-saut { position: absolute; left: -9999px; }
 .lien-saut:focus { left: 16px; top: 16px; background: var(--acc); color: #fff; padding: 8px; z-index: 9; }
-header.site img.logo-tsa { height: 192px; width: auto; }
+header.site img.logo-tsa { height: 192px; width: auto; border-radius: 8px; }
 header.site .wrap { gap: 0; }
 .logo-mts { height: 12px; width: auto; vertical-align: middle; margin-right: 8px; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
@@ -53,7 +54,7 @@ nav.menu ul { margin: 0; justify-content: flex-end; }
 nav.fil { margin: 16px 0 0; font-size: .9rem; color: var(--mut); }
 nav.fil a { min-height: 44px; display: inline-flex; align-items: center; }
 nav.sommaire { background: var(--bg2); border: 1px solid var(--line); border-radius: 8px; padding: 12px 16px; margin: 16px 0 24px; }
-nav.sommaire .sommaire-titre { margin: 0 0 4px; font-weight: 700; color: var(--acc-txt); }
+nav.sommaire .sommaire-titre { margin: 0 0 4px; font-weight: 700; color: var(--titre); }
 nav.sommaire ul { margin: 0; padding-left: 20px; }
 nav.sommaire li { margin: 0; }
 nav.sommaire a { display: inline-flex; align-items: center; min-height: 44px; }
