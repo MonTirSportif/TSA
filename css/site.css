@@ -80,3 +80,8 @@ h1, h2, h3 { overflow-wrap: break-word; hyphens: manual; }
 @media (max-width: 380px) { html.grand h1 { font-size: 1.5rem; } }
 nav.menu a { padding: 0 9px; white-space: nowrap; }
 @media (max-width: 1300px) { html.grand .grand-btn { margin: 8px 0 0; } }
+figure.photo { margin: 12px 0 16px; }
+figure.photo img { width: 100%; height: auto; border-radius: 8px; display: block; }
+figure.photo figcaption { margin-top: 6px; }
+.duo { margin: 12px 0 16px; }
+.duo img { aspect-ratio: 4 / 3; object-fit: cover; }
