@@ -46,3 +46,7 @@ header.site .wrap { gap: 0; }
 .galerie figure { margin: 0; }
 .galerie img { width: 100%; height: auto; border-radius: 8px; display: block; }
 .galerie figcaption { margin-top: 6px; }
+header.site .wrap { flex-wrap: nowrap; align-items: center; }
+nav.menu { flex: 1 1 auto; min-width: 0; }
+nav.menu ul { margin: 0; justify-content: flex-end; }
+@media (max-width: 900px) { header.site .wrap { flex-wrap: wrap; } nav.menu ul { justify-content: flex-start; } }
