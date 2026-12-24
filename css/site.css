@@ -179,3 +179,10 @@ details.res > p { margin: 0; padding: 0 16px 12px; }
 .partager-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border: 1px solid var(--acc-txt); border-radius: 99px; background: var(--bg); color: var(--acc-txt); font: inherit; font-weight: 700; cursor: pointer; }
 @media print { .partager { display: none; } }
 [data-mois] h2 { margin-top: 0; }
+/* Maquettes : à retirer d'une page une fois son contenu validé par le club. */
+.maquette { border: 3px dashed var(--rouge); border-radius: 8px; padding: 12px 16px; margin: 16px 0; background: var(--bg2); }
+.maquette p { margin: 0 0 4px; }
+.a-completer { font-weight: 700; text-decoration: underline dashed var(--rouge); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.champ { display: block; margin: 0 0 16px; }
+.champ input, .champ select { display: block; width: 100%; max-width: 420px; min-height: 44px; margin-top: 4px; padding: 8px 12px; border: 1px solid var(--mut); border-radius: 8px; background: var(--bg); color: var(--ink); font: inherit; box-sizing: border-box; }
+button.bouton:disabled { opacity: 1; background: var(--bg2); color: var(--ink); border: 2px dashed var(--mut); cursor: not-allowed; }
