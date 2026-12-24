@@ -53,6 +53,60 @@
    "titre": "Championnat de France 10m à Chalons en Champagne",
    "debut": "2027-02-08",
    "fin": "2027-02-13"
+  },
+  {
+   "genre": "match",
+   "titre": "Tournoi des Aiglons - ETPA",
+   "debut": "2027-02-14",
+   "fin": "2027-02-14"
+  },
+  {
+   "genre": "match",
+   "titre": "Tournoi des Aiglons - CTP Pertuis",
+   "debut": "2027-02-21",
+   "fin": "2027-02-21"
+  },
+  {
+   "genre": "match",
+   "titre": "CDF des clubs 10m - NARBONNE",
+   "debut": "2027-03-13",
+   "fin": "2027-03-14"
+  },
+  {
+   "genre": "match",
+   "titre": "Tournoi des Aiglons - GTS",
+   "debut": "2027-03-21",
+   "fin": "2027-03-21"
+  },
+  {
+   "genre": "match",
+   "titre": "Championnat Régional EDT",
+   "debut": "2027-04-03",
+   "fin": "2027-04-04"
+  },
+  {
+   "genre": "match",
+   "titre": "Tournoi des Aiglons - CTS Salon de Provence",
+   "debut": "2027-04-11",
+   "fin": "2027-04-11"
+  },
+  {
+   "genre": "match",
+   "titre": "Championnat de France EDT - CNTS Châteauroux",
+   "debut": "2027-05-06",
+   "fin": "2027-05-09"
+  },
+  {
+   "genre": "match",
+   "titre": "Tournoi des Aiglons - STASA Aix en Provence",
+   "debut": "2027-05-16",
+   "fin": "2027-05-16"
+  },
+  {
+   "genre": "match",
+   "titre": "Tournoi des Aiglons - VST Vitrolles",
+   "debut": "2027-05-23",
+   "fin": "2027-05-23"
   }
  ]
 }
