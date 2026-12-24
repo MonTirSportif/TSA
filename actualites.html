@@ -26,6 +26,7 @@
 <link rel="stylesheet" href="css/site.css">
 <script src="js/affichage.js"></script>
 <script src="js/partager.js"></script>
+<script src="js/calendrier.js" defer></script>
 </head>
 <body>
 <a class="lien-saut" href="#contenu">Aller au contenu</a>
@@ -36,18 +37,34 @@
 <div class="txt"><nav class="fil" aria-label="Fil d’Ariane"><a href="index.html">Accueil</a> › Actualités et calendrier</nav></div>
 <main id="contenu"><div class="txt">
 <h1>Actualités et calendrier</h1>
-<nav class="sommaire" aria-label="Sommaire de la page"><p class="sommaire-titre">Sommaire</p><ul><li><a href="#dernieres-nouvelles">Dernières nouvelles</a></li><li><a href="#calendrier">Calendrier</a></li><li><a href="#tirs-controles">Tirs contrôlés</a></li></ul></nav>
+<nav class="sommaire" aria-label="Sommaire de la page"><p class="sommaire-titre">Sommaire</p><ul><li><a href="#dernieres-nouvelles">Dernières nouvelles</a></li><li><a href="#calendrier">Calendrier</a></li><li><a href="#abonnement">Ajouter à mon agenda</a></li><li><a href="#tirs-controles">Tirs contrôlés</a></li></ul></nav>
 <h2 id="dernieres-nouvelles">Dernières nouvelles</h2>
 <ul class="liste">
-<li><strong>Prochaine compétition</strong> : le championnat de France 10 m, du 8 au 13 février 2027, à Châlons-en-Champagne (Le Capitole en Champagne).</li>
+<li><strong>À retenir</strong> : le championnat de France 10 m, du 8 au 13 février 2027, à Châlons-en-Champagne (Le Capitole en Champagne).</li>
 <li><strong>Presse</strong> : le TSA a fait l’objet d’un article dans le magazine L’APT, édition d’octobre, disponible en version papier et numérique. <a href="https://www.calameo.com/lapt-magazine/books/006040986dc035c3445f4" target="_blank" rel="noopener">Lire le magazine</a> (ouvre un nouvel onglet).</li>
 </ul>
 <h2 id="calendrier">Calendrier</h2>
-<p>Le calendrier regroupe les compétitions, les tirs contrôlés et les événements de l’école de tir.</p>
-<div style="position:relative;width:100%;max-width:1120px;height:600px;margin:16px 0">
-<iframe title="Calendrier du Club-TSA" src="https://calendar.google.com/calendar/embed?src=tsa-apt.com_1t7pai0ar58t9kblhhaqj4ham8%40group.calendar.google.com&amp;src=tsa-apt.com_a0qhit8vpmndn1p3db1acqlgqs%40group.calendar.google.com&amp;src=tsa-apt.com_hhvpjbiejtu1dvpfufietvinak%40group.calendar.google.com&amp;src=tsa-apt.com_nbi0chjnie5sse1m3adn3c0b34%40group.calendar.google.com&amp;ctz=Europe%2FParis&amp;mode=MONTH" style="border:0;width:100%;height:100%" frameborder="0" scrolling="no"></iframe>
+<p class="fermeture" data-fermeture hidden></p>
+<p>Le calendrier regroupe les compétitions, les tirs contrôlés, les ouvertures et les fermetures du club.</p>
+<div class="agenda-choix" hidden>
+<button type="button" class="pastille" data-agenda="" aria-pressed="true">Tout</button>
+<button type="button" class="pastille" data-agenda="tsa-apt.com_hhvpjbiejtu1dvpfufietvinak" aria-pressed="false">Compétitions</button>
+<button type="button" class="pastille" data-agenda="tsa-apt.com_a0qhit8vpmndn1p3db1acqlgqs" aria-pressed="false">Tirs contrôlés</button>
+<button type="button" class="pastille" data-agenda="tsa-apt.com_1t7pai0ar58t9kblhhaqj4ham8" aria-pressed="false">Ouvertures</button>
+<span class="sep"></span>
+<button type="button" class="pastille" data-vue="AGENDA" aria-pressed="true">En liste</button>
+<button type="button" class="pastille" data-vue="MONTH" aria-pressed="false">Par mois</button>
 </div>
-<p class="note">Si le calendrier ne s’affiche pas, <a href="https://calendar.google.com/calendar/embed?src=tsa-apt.com_1t7pai0ar58t9kblhhaqj4ham8%40group.calendar.google.com&amp;src=tsa-apt.com_a0qhit8vpmndn1p3db1acqlgqs%40group.calendar.google.com&amp;src=tsa-apt.com_hhvpjbiejtu1dvpfufietvinak%40group.calendar.google.com&amp;src=tsa-apt.com_nbi0chjnie5sse1m3adn3c0b34%40group.calendar.google.com&amp;ctz=Europe%2FParis&amp;mode=MONTH" target="_blank" rel="noopener">ouvrez le calendrier du club dans Google Agenda</a> (ouvre un nouvel onglet).</p>
+<div class="cadre-agenda"><iframe id="agenda" title="Calendrier du Club-TSA" src="https://calendar.google.com/calendar/embed?src=tsa-apt.com_1t7pai0ar58t9kblhhaqj4ham8%40group.calendar.google.com&amp;src=tsa-apt.com_a0qhit8vpmndn1p3db1acqlgqs%40group.calendar.google.com&amp;src=tsa-apt.com_hhvpjbiejtu1dvpfufietvinak%40group.calendar.google.com&amp;src=tsa-apt.com_nbi0chjnie5sse1m3adn3c0b34%40group.calendar.google.com&amp;ctz=Europe%2FParis&amp;hl=fr&amp;mode=AGENDA"></iframe></div>
+<p class="note">Si le calendrier ne s’affiche pas, <a href="https://calendar.google.com/calendar/embed?src=tsa-apt.com_1t7pai0ar58t9kblhhaqj4ham8%40group.calendar.google.com&amp;src=tsa-apt.com_a0qhit8vpmndn1p3db1acqlgqs%40group.calendar.google.com&amp;src=tsa-apt.com_hhvpjbiejtu1dvpfufietvinak%40group.calendar.google.com&amp;src=tsa-apt.com_nbi0chjnie5sse1m3adn3c0b34%40group.calendar.google.com&amp;ctz=Europe%2FParis&amp;hl=fr&amp;mode=AGENDA" target="_blank" rel="noopener">ouvrez-le dans Google Agenda<span class="visually-hidden"> (ouvre un nouvel onglet)</span></a>.</p>
+<h2 id="abonnement">Ajouter à mon agenda</h2>
+<p>Abonnez-vous une seule fois : les nouvelles dates et les changements arrivent ensuite tout seuls dans votre agenda, parfois avec quelques heures de retard.</p>
+<ul class="liste">
+<li><strong>Compétitions</strong> : matchs, championnats et tournois.<br><a href="webcal://calendar.google.com/calendar/ical/tsa-apt.com_hhvpjbiejtu1dvpfufietvinak%40group.calendar.google.com/public/basic.ics">iPhone, Mac ou Outlook</a> · <a href="https://calendar.google.com/calendar/u/0/r?cid=tsa-apt.com_hhvpjbiejtu1dvpfufietvinak%40group.calendar.google.com" target="_blank" rel="noopener">Google Agenda<span class="visually-hidden"> (ouvre un nouvel onglet)</span></a></li>
+<li><strong>Tirs contrôlés</strong> : les séances et leurs horaires.<br><a href="webcal://calendar.google.com/calendar/ical/tsa-apt.com_a0qhit8vpmndn1p3db1acqlgqs%40group.calendar.google.com/public/basic.ics">iPhone, Mac ou Outlook</a> · <a href="https://calendar.google.com/calendar/u/0/r?cid=tsa-apt.com_a0qhit8vpmndn1p3db1acqlgqs%40group.calendar.google.com" target="_blank" rel="noopener">Google Agenda<span class="visually-hidden"> (ouvre un nouvel onglet)</span></a></li>
+<li><strong>Ouvertures</strong> : permanences et fermetures du club.<br><a href="webcal://calendar.google.com/calendar/ical/tsa-apt.com_1t7pai0ar58t9kblhhaqj4ham8%40group.calendar.google.com/public/basic.ics">iPhone, Mac ou Outlook</a> · <a href="https://calendar.google.com/calendar/u/0/r?cid=tsa-apt.com_1t7pai0ar58t9kblhhaqj4ham8%40group.calendar.google.com" target="_blank" rel="noopener">Google Agenda<span class="visually-hidden"> (ouvre un nouvel onglet)</span></a></li>
+</ul>
+<p class="note">Sur un téléphone Android, choisissez « Google Agenda ». Si l’agenda ne s’ajoute pas, ouvrez cette page sur un ordinateur : il apparaîtra ensuite sur le téléphone.</p>
 <h2 id="tirs-controles">Tirs contrôlés</h2>
 <p>Les séances de tirs contrôlés sont annoncées au calendrier. Les places se réservent sur le tableau d’affichage du club.</p>
 </div></main>

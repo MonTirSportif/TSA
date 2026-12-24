@@ -1,0 +1,58 @@
+{
+ "maj": "2026-12-24",
+ "evenements": [
+  {
+   "genre": "ferme",
+   "titre": "CLUB FERME",
+   "debut": "2026-12-23",
+   "fin": "2027-01-03"
+  },
+  {
+   "genre": "match",
+   "titre": "Match amical 10m - AUBAGNE",
+   "debut": "2027-01-02",
+   "fin": "2027-01-03"
+  },
+  {
+   "genre": "tir",
+   "titre": "Tirs contrôlés",
+   "debut": "2027-01-04",
+   "fin": "2027-01-04",
+   "de": "14:30",
+   "a": "16:30"
+  },
+  {
+   "genre": "match",
+   "titre": "Départemental des clubs - 10m",
+   "debut": "2027-01-10",
+   "fin": "2027-01-10",
+   "lieu": "APT"
+  },
+  {
+   "genre": "match",
+   "titre": "Régional des clubs 10m - MARSEILLE",
+   "debut": "2027-01-24",
+   "fin": "2027-01-24"
+  },
+  {
+   "genre": "tir",
+   "titre": "Tirs contrôlés",
+   "debut": "2027-01-24",
+   "fin": "2027-01-24",
+   "de": "10:00",
+   "a": "11:00"
+  },
+  {
+   "genre": "match",
+   "titre": "Tournoi des Aiglons - APT",
+   "debut": "2027-01-31",
+   "fin": "2027-01-31"
+  },
+  {
+   "genre": "match",
+   "titre": "Championnat de France 10m à Chalons en Champagne",
+   "debut": "2027-02-08",
+   "fin": "2027-02-13"
+  }
+ ]
+}

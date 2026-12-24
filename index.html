@@ -26,6 +26,7 @@
 <link rel="stylesheet" href="css/site.css">
 <script src="js/affichage.js"></script>
 <script src="js/partager.js"></script>
+<script src="js/calendrier.js" defer></script>
 <script src="js/saison.js" defer></script>
 </head>
 <body>
@@ -38,6 +39,7 @@
 <main id="contenu"><div class="txt">
 <h1>Bienvenue au Club-TSA</h1>
 <p>Le Tir Sportif Aptésien (TSA) est un club de tir à la carabine et au pistolet, à Apt. Il accueille les enfants dès 8 ans et les adultes, en loisir comme en compétition.</p>
+<p class="fermeture" data-fermeture hidden></p>
 <div class="questions">
 <div class="carte"><h2 id="essayer">Puis-je essayer ?</h2>
 <p>Oui, en préparant votre venue avec le club. Pas besoin de savoir tirer : tout commence par la sécurité.</p>
@@ -70,9 +72,12 @@
 <h2 id="enfant">Pour votre enfant</h2>
 <p>L’école de tir accueille les jeunes dès 8 ans, avec du matériel adapté à leur âge. Le droit d’entrée est gratuit pour eux.</p>
 <p><a class="bouton" href="ecole-de-tir.html">Découvrir l’école de tir</a></p>
+<div data-prochains="3" hidden><h2 id="prochains-rendez-vous">Prochains rendez-vous</h2>
+<ul class="liste"></ul>
+<p><a href="actualites.html#calendrier">Tout le calendrier</a> · <a href="actualites.html#abonnement">Ajouter à mon agenda</a></p></div>
 <h2 id="les-dernieres-nouvelles">Les dernières nouvelles</h2>
 <ul class="liste">
-<li>Prochaine compétition : le championnat de France 10 m, du 8 au 13 février 2027, à Châlons-en-Champagne.</li>
+<li>À retenir : le championnat de France 10 m, du 8 au 13 février 2027, à Châlons-en-Champagne.</li>
 <li>Le TSA a fait l’objet d’un article dans le magazine L’APT, en octobre.</li></ul>
 <p><a href="actualites.html">Toutes les actualités</a></p>
 <h2 id="membres">Vous êtes déjà membre ?</h2>
