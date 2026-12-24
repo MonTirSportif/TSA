@@ -175,3 +175,6 @@ details.res > p { margin: 0; padding: 0 16px 12px; }
   .a-imprimer .dip-place { font-size: 26pt; }
   .a-imprimer .dip-note { font-size: 10pt; }
 }
+.partager { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin: 8px 0 0; }
+.partager-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border: 1px solid var(--acc-txt); border-radius: 99px; background: var(--bg); color: var(--acc-txt); font: inherit; font-weight: 700; cursor: pointer; }
+@media print { .partager { display: none; } }
