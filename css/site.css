@@ -213,3 +213,21 @@ nav.sommaire a { min-width: 44px; }
 @media print { .fin-page a { display: none; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
 
+/* Téléphone : petit logo, boutons « A+ » et « Menu », menu replié (js/affichage.js) */
+.menu-btn { display: none; }
+@media (max-width: 759px) {
+  header.site { padding: 8px 0; }
+  header.site img.logo-tsa { height: 72px; display: block; }
+  .menu-repli header.site .wrap { align-items: center; gap: 8px; }
+  .menu-repli header.site .grand-btn { margin: 0 0 0 auto; }
+  .menu-repli .grand-txt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .menu-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border: 1px solid var(--acc); border-radius: 99px; background: var(--acc); color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+  .menu-btn .m-f, .menu-btn[aria-expanded="true"] .m-o { display: none; }
+  .menu-btn[aria-expanded="true"] .m-f { display: inline; }
+  .menu-repli nav.menu { display: none; flex: 1 1 100%; }
+  .menu-repli nav.menu.ouvert { display: block; }
+  .menu-repli nav.menu ul { flex-direction: column; gap: 0; }
+  .menu-repli nav.menu li { border-top: 1px solid var(--line); }
+  .menu-repli nav.menu a { display: flex; min-height: 48px; padding: 0 12px; }
+}
+@media print { .menu-btn { display: none; } }
